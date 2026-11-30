@@ -102,15 +102,15 @@ function Portfolio() {
   return (
     <div className="portfolio" id="top">
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="Zayn home">
+        <a className="brand" href="/#top" aria-label="Zayn home">
           <span className="brand-dot" />
           <strong>Athisakthi</strong>
           <span>Web Developer</span>
         </a>
         <nav aria-label="Main navigation">
-          <a href="#resume">Resume</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+          <a href="/#resume">Resume</a>
+          <a href="/#projects">Projects</a>
+          <a href="/#contact">Contact</a>
         </nav>
       </header>
 
@@ -154,9 +154,9 @@ function Portfolio() {
               · MongoDB · MySQL
             </p>
             <div className="action-row">
-              <a className="action action-green" href="#resume">Resume</a>
-              <a className="action action-blue" href="#experience">Experience</a>
-              <a className="action action-black" href="#contact">Let&apos;s talk</a>
+              <a className="action action-green" href="/#resume">Resume</a>
+              <a className="action action-blue" href="/#experience">Experience</a>
+              <a className="action action-black" href="/#contact">Let&apos;s talk</a>
             </div>
           </div>
         </section>
@@ -309,6 +309,16 @@ function Portfolio() {
                 <p>FOLLOW ME</p>
                 <div>
                   <a href="https://www.linkedin.com/in/athisakthi/" aria-label="LinkedIn">in</a>
+                  <a
+                    className="github-icon"
+                    href="https://github.com/Athisakthi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub profile"
+                    title="https://github.com/Athisakthi"
+                  >
+                    <img src="/github.svg" alt="" />
+                  </a>
                 </div>
               </div>
             </aside>

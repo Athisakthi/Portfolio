@@ -698,7 +698,8 @@ footer a {
   gap: 12px;
 }
 
-.follow > div a {
+.follow > div a,
+.follow > div .github-icon {
   width: 44px;
   height: 44px;
   display: inline-flex;
@@ -710,6 +711,11 @@ footer a {
   font-size: 13px;
   font-weight: 700;
   text-decoration: none;
+}
+
+.github-icon img {
+  width: 19px;
+  height: 19px;
 }
 
 .availability {
