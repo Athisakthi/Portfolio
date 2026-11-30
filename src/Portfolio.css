@@ -70,7 +70,7 @@
   min-height: 654px;
   display: grid;
   grid-template-columns: 47.5% 52.5%;
-  align-items: center;
+  align-items: start;
   padding: 48px 118px 28px 130px;
   background: #fff;
   border-bottom: 1px solid #f2f2f4;
@@ -79,13 +79,13 @@
 .portrait-wrap {
   position: relative;
   width: 452px;
-  height: 500px;
+  height: auto;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding-top: 58px;
+  padding-top: 0;
 }
 
 .portrait-circle {
@@ -139,13 +139,13 @@
 
 .corner-tl {
   left: 4px;
-  top: 46px;
+  top: -12px;
   border-width: 1.5px 0 0 1.5px;
 }
 
 .corner-tr {
   right: 4px;
-  top: 46px;
+  top: -12px;
   border-width: 1.5px 1.5px 0 0;
 }
 
@@ -799,7 +799,7 @@ footer a {
   }
 
   .portrait-wrap {
-    height: 470px;
+    height: auto;
   }
 
   .hero-copy {
@@ -842,7 +842,7 @@ footer a {
 
   .portrait-wrap {
     width: min(88vw, 430px);
-    height: 470px;
+    height: auto;
   }
 
   .portrait-circle {
@@ -948,7 +948,7 @@ footer a {
   }
 
   .portrait-wrap {
-    height: 390px;
+    height: auto;
   }
 
   .portrait-circle {

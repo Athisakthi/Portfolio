@@ -46,8 +46,8 @@ const skills = [
 const featuredProject = {
   image: suriyaHospitalImage,
   code: 'P.01 — 2026',
-  title: 'Suriya Hospital Website',
-  copy: 'Rebuilt onboarding and everyday banking flows around how people actually move money — fewer screens, plainer language, faster tasks.',
+  title: 'Suriya Hospital – Healthcare Website Development',
+  copy: 'Developed a responsive healthcare website for Suriya Hospital, Tenkasi, to showcase hospital facilities, medical services, treatments, and doctor information. Implemented user-friendly navigation, enquiry forms, and informative content to help patients easily access hospital information and connect with the hospital.',
   role: 'Web Developer',
   platform: 'PHP Full Stack',
   year: '2026',
@@ -57,26 +57,15 @@ const featuredProject = {
 const projects = [
   {
     code: 'P.02 — 2026',
-    title: 'Vritika Devi Ayurveda Website',
-    copy: 'A dashboard that turns dense product data into three questions answered at a glance.',
-    result: '+100% task completion',
+    title: 'Vritika Devi – Ayurveda Healthcare Website',
+    copy: 'Designed and developed a responsive website for Vritika Devi, an Ayurveda healthcare platform, to present treatment services, healthcare information, and clinic details. Implemented an interactive contact form with email integration to help visitors submit enquiries and connect with the clinic easily.',
     image: vritikaAyurvedaImage,
     alt: 'Vritika Devi Ayurveda website homepage',
+    role: 'Web Developer',
+    platform: 'PHP Full Stack',
+    year: '2026',
+    outcome: '+100% task completion',
   },
-  // {
-  //   code: 'P.03 — 2023',
-  //   title: 'Atelier Market',
-  //   copy: 'A calm, editorial shopping experience for a Copenhagen fashion label — from discovery to checkout.',
-  //   result: '+24% conversion',
-  //   image: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85',
-  // },
-  // {
-  //   code: 'P.04 — 2022',
-  //   title: 'Foundations',
-  //   copy: 'A token-based component library that let four product teams ship consistently without slowing down.',
-  //   result: '120+ components',
-  //   image: 'https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?auto=format&fit=crop&w=900&q=85',
-  // },
 ]
 
 function Portfolio() {
@@ -108,7 +97,7 @@ function Portfolio() {
           <span>Web Developer</span>
         </a>
         <nav aria-label="Main navigation">
-          <a href="/#resume">Resume</a>
+          <a href="/#experience">Experience</a>
           <a href="/#projects">Projects</a>
           <a href="/#contact">Contact</a>
         </nav>
@@ -144,10 +133,6 @@ function Portfolio() {
               interfaces, and turning creative ideas into real-world digital solutions.
             </p>
             <p>
-              I continuously explore new technologies, improve my coding skills, and challenge
-              myself to become a better developer every day.
-            </p>
-            <p>
               <strong>My Technologies:</strong> 
             </p>
             <p>React.js · JavaScript · HTML · CSS · PHP · Node.js
@@ -162,7 +147,7 @@ function Portfolio() {
         </section>
 
         <section className="resume-section" id="resume">
-          <p className="section-index">01 — RESUME</p>
+          <p className="section-index">01 — ROLE</p>
           <h2>Full stack &<br />Web Developer</h2>
           <div className="section-rule" />
 
@@ -273,19 +258,44 @@ function Portfolio() {
             </div>
           </article>
 
-          <div className="project-grid">
-            {projects.map((project) => (
-              <article className="project-card" key={project.title}>
-                <div className="image-zoom project-card-image">
+          {projects.map((project) => (
+            <article className="featured-project" key={project.title}>
+              <div className="featured-image">
+                <span className="corner corner-tl" />
+                <span className="corner corner-tr" />
+                <span className="corner corner-bl" />
+                <span className="corner corner-br" />
+                <div className="image-zoom featured-photo">
                   <img src={project.image} alt={project.alt} />
                 </div>
+                <p>Project. 02 - VritikaDevi , Website</p>
+              </div>
+              <div className="featured-copy">
                 <p className="project-code">{project.code}</p>
                 <h3>{project.title}</h3>
                 <p className="project-description">{project.copy}</p>
-                <p className="project-result">{project.result}</p>
-              </article>
-            ))}
-          </div>
+                <div className="project-rule" />
+                <dl className="project-facts">
+                  <div>
+                    <dt>ROLE</dt>
+                    <dd>{project.role}</dd>
+                  </div>
+                  <div>
+                    <dt>PLATFORM</dt>
+                    <dd>{project.platform}</dd>
+                  </div>
+                  <div>
+                    <dt>YEAR</dt>
+                    <dd>{project.year}</dd>
+                  </div>
+                  <div>
+                    <dt>OUTCOME</dt>
+                    <dd>{project.outcome}</dd>
+                  </div>
+                </dl>
+              </div>
+            </article>
+          ))}
         </section>
 
         <section className="contact" id="contact" aria-labelledby="contact-title">
